@@ -160,10 +160,9 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 
-**Harsh Raj**
+**Sanatan Sharma**
 
-- LinkedIn: https://www.linkedin.com/in/harsh-raj-bbb18436a/
-- GitHub: https://github.com/harshu290
+- LinkedIn: https://www.linkedin.com/in/sanatan-sharma-20171434b/
 
 ---
 
